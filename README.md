@@ -47,3 +47,4 @@ A resposta deve ser um JSON contendo a cidade e as temperaturas em Celsius, Fahr
 Para visualizar os traces gerados pela aplicação, acesse o Zipkin no seu navegador:
 
 [http://localhost:9411](http://localhost:9411)
+# labs-go-2
